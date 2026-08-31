@@ -8,7 +8,7 @@ function App() {
   return (
     <>
       <nav className="navbar" aria-label="Main navigation">
-        <a className="navbar-brand" href="#center">My Website</a>
+        <a className="navbar-brand" href="#center">SPJC</a>
         <ul className="navbar-links">
           <li><a href="#center">Home</a></li>
           <li><a href="#next-steps">About</a></li>
@@ -21,7 +21,7 @@ function App() {
           <img src={SPJCLogo} className="base" width="170" height="179" alt="SPJC logo" />
         </div>
         <div>
-          <h1>Jason Owen</h1>
+          <h1>Razan Salih</h1>
           <h1>SPJC</h1> {/* Change to College Name */}
           <p>Edit <code>src/App.tsx</code> and save to test <code>HMR</code></p>
         </div>
